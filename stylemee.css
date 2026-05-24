@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #041836;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 0 0.5 rem;
+    max-width: 1200px;
+}
+
+header h1 {
+    color: #eeeeee;
+    font-size: 40px;
+}
+
+.x {
+    font-size: 34px;
+    color: #eeeeee;
+}
+
+.text {
+    margin: 4px;
+    padding: 4px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer a {
+    color: #eeeeee;
+    font-size: 20px;
+    max-width: 25px;
+}
